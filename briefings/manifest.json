@@ -3830,5 +3830,18 @@
         "file": "briefings/2026_11_30_morning.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "label": "2026년 12월 1일 (화)",
+    "sessions": [
+      {
+        "time": "16:00",
+        "emoji": "☀️",
+        "period": "오후",
+        "ready": true,
+        "file": "briefings/2026_12_01_afternoon.html"
+      }
+    ]
   }
 ]
