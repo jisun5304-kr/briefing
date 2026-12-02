@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시황 브리핑 — 12/3 (목) 오전</title>
+<style>
+:root{--bg:#f5f5f3;--surface:#fff;--border:#e0e0dc;--thead:#f0f0ee;--row-hover:#f8f8f6;--text:#222;--dim:#666;--muted:#aaa;--summary-bg:#eff6ff;--summary-border:#93c5fd;--summary-text:#1e3a5f;--card-shadow:0 1px 4px rgba(0,0,0,.06);--up:#16a34a;--up-bg:rgba(22,163,74,.08);--down:#dc2626;--down-bg:rgba(220,38,38,.08);--info:#3b82f6;--info-bg:rgba(59,130,246,.08);--warn:#d97706;--warn-bg:rgba(217,119,6,.08)}
+html.dark{--bg:#0b1120;--surface:#131e33;--border:#1e2e4a;--thead:#0f1928;--row-hover:#1a2940;--text:#dce6f5;--dim:#8fa4c0;--muted:#5a7090;--summary-bg:rgba(59,130,246,.08);--summary-border:#3b82f6;--summary-text:#dce6f5;--card-shadow:0 1px 4px rgba(0,0,0,.3);--up:#4ade80;--up-bg:rgba(74,222,128,.10);--down:#f87171;--down-bg:rgba(248,113,113,.10);--info:#3b82f6;--info-bg:rgba(59,130,246,.10);--warn:#fbbf24;--warn-bg:rgba(251,191,36,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;line-height:1.6;padding:16px}
+h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;box-shadow:var(--card-shadow);position:relative;margin-bottom:12px}
+.card.bar-up::before,.card.bar-down::before,.card.bar-info::before,.card.bar-warn::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.card.bar-up::before{background:var(--up)}.card.bar-down::before{background:var(--down)}.card.bar-info::before{background:var(--info)}.card.bar-warn::before{background:var(--warn)}
+.card-inner{padding-left:8px}
+.index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:600px){.index-grid{grid-template-columns:1fr}}
+.index-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;position:relative}
+.index-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.index-card.up::before{background:var(--up)}.index-card.down::before{background:var(--down)}.index-card.flat::before{background:var(--warn)}
+.signal{position:absolute;top:10px;right:10px;width:10px;height:10px;border-radius:50%}
+.signal.up{background:var(--up);box-shadow:0 0 8px rgba(74,222,128,.5)}.signal.down{background:var(--down);box-shadow:0 0 8px rgba(248,113,113,.5)}.signal.flat{background:var(--warn);box-shadow:0 0 8px rgba(251,191,36,.5)}
+.index-name{font-size:11px;color:var(--dim);margin-bottom:4px;font-weight:600}
+.index-val{font-size:20px;font-weight:700}
+.index-chg{font-size:13px;font-weight:600;margin-top:2px}
+.index-chg.up{color:var(--up)}.index-chg.down{color:var(--down)}.index-chg.flat{color:var(--warn)}
+.section{margin-bottom:20px}
+.bullet-list{list-style:none;padding:0}
+.bullet-list li{padding:5px 0;border-bottom:1px solid var(--border);font-size:13px}
+.bullet-list li:last-child{border-bottom:none}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--thead);color:var(--dim);font-size:11px;font-weight:600;padding:7px 10px;text-align:left}
+td{padding:7px 10px;border-bottom:1px solid var(--border)}
+tr:hover td{background:var(--row-hover)}
+.up-txt{color:var(--up);font-weight:600}.down-txt{color:var(--down);font-weight:600}.warn-txt{color:var(--warn);font-weight:600}
+.disclaimer{margin-top:24px;padding:10px 14px;border-radius:6px;background:var(--thead);color:var(--muted);font-size:11.5px;text-align:center}
+</style>
+<script>
+const params=new URLSearchParams(location.search);
+if(params.get('theme')==='dark') document.documentElement.classList.add('dark');
+window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document.documentElement.classList.toggle('dark',e.data.theme==='dark');}});
+</script>
+</head>
+<body>
+
+<!-- ① 한 줄 요약 -->
+<div class="section">
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <div style="font-size:12px;color:var(--dim);margin-bottom:4px">🌅 오전 브리핑 · 12/3 (목) 07:30</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">⚖️ 다우 상승·나스닥 하락, AI·반도체 매도세 속 혼조 마감</div>
+      <div style="font-size:13px;color:var(--dim)">밤사이 뉴욕증시는 업종별로 엇갈린 흐름을 보였습니다. 다우존스는 +0.82%, S&amp;P 500은 +0.20% 올랐지만 나스닥은 -0.27%로 밀렸습니다. AI 관련주와 반도체 매물이 기술주를 눌렀고 엔비디아가 장 초반 3% 이상 하락했다는 보도가 나왔습니다. 국내 증시는 코스피 +1.21%로 강했던 반면 코스닥은 -0.66%로 부진했고, 원/달러 환율은 1,325원으로 소폭 올랐습니다. 이달 금리 인상 전망과 긴축 장기화 우려가 이어지는 만큼 반도체 약세 여파와 환율 흐름을 확인할 필요가 있습니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 엔비디아 등 AI·반도체주 약세의 국내 전이 여부, 이달 금리 결정 앞둔 긴축 경계감, 원/달러 환율 및 외국인 수급</div>
+    </div>
+  </div>
+</div>
+
+<!-- ② 주요 지수 (실제 데이터) -->
+<div class="section">
+  <h2>② 주요 지수 <span style="font-size:11px;font-weight:400;color:var(--dim)">(밤사이 미국 증시 마감 기준)</span></h2>
+  <div class="index-grid">
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">S&amp;P 500</div>
+      <div class="index-val">7,419</div>
+      <div class="index-chg up">▲ +0.20%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">상승 마감, 기술주 부진을 경기민감주가 상쇄</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">나스닥</div>
+      <div class="index-val">24,732</div>
+      <div class="index-chg down">▼ -0.27%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">AI·반도체 매물에 하락 전환</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">다우존스</div>
+      <div class="index-val">51,355</div>
+      <div class="index-chg up">▲ +0.82%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">순환매 속에 지수 중 가장 강세</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">코스피</div>
+      <div class="index-val">5,285</div>
+      <div class="index-chg up">▲ +1.21%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">대형주 중심으로 강세 마감</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">코스닥</div>
+      <div class="index-val">731.72</div>
+      <div class="index-chg down">▼ -0.66%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">약세, 코스피와 차별화된 흐름</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">USD/KRW</div>
+      <div class="index-val">1,325</div>
+      <div class="index-chg up">▲ +0.11%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">달러 단기 강세 전망 속 소폭 상승</div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- ③ 오늘 장 주요 변수 (해설) -->
+<div class="section">
+  <h2>③ 오늘 장 주요 변수</h2>
+  <div class="card bar-info">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>🤖 <strong>AI 관련주 매도세</strong> — AI·반도체주 매물로 뉴욕증시가 혼조 출발했고 엔비디아는 3% 이상 하락했다는 보도.</li>
+        
+        <li>🏦 <strong>긴축 장기화 경계</strong> — 경제학자 93명 전원이 이달 금리 인상을 예상한다는 조사 결과가 부담 요인.</li>
+        
+        <li>💵 <strong>달러 강세 전망</strong> — 달러 단기 강세 전망이 확대되고 약세 전환은 2027년으로 예상되는 분위기.</li>
+        
+        <li>🛒 <strong>서학개미 순매수</strong> — 11월 미국 주식 순매수가 7조 3천억 원으로 올해 최대를 기록.</li>
+        
+        <li>📈 <strong>블랙록 투자등급 상향</strong> — 블랙록이 미국 주식 투자의견을 &#39;비중확대&#39;로 상향, 7주 만의 입장 선회.</li>
+        
+        <li>₿ <strong>비트코인 변동성</strong> — 11월 급락 이후 6만 달러선에서 반등을 시도하며 위험자산 심리에 영향 가능성.</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ④ 섹터·종목 체크 (해설) -->
+<div class="section">
+  <h2>④ 주요 섹터 및 종목 체크</h2>
+  <div class="card">
+    <div class="card-inner">
+      <table>
+        <thead>
+          <tr><th>섹터 / 종목</th><th>주목 이유</th><th>방향성</th></tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>반도체(삼성전자·SK하이닉스)</td>
+            <td>엔비디아 등 미국 반도체주 약세의 영향 가능성</td>
+            <td class="down-txt">▼ 약세 가능성</td>
+          </tr>
+          
+          <tr>
+            <td>전력·전선주</td>
+            <td>비츠로테크·서남 20%대 급등 등 전력주 강세 흐름 지속 여부</td>
+            <td class="up-txt">▲ 강세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>AI 관련주</td>
+            <td>AI 관련주 매도세와 엔비디아 GTC 행사 소식이 엇갈리는 구간</td>
+            <td class="warn-txt">→ 변동성 확대</td>
+          </tr>
+          
+          <tr>
+            <td>금·귀금속</td>
+            <td>UBS가 연말 금값 목표를 4,250달러로 낮추는 등 긴축 부담 지속</td>
+            <td class="down-txt">▼ 약세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>가상자산 관련주</td>
+            <td>비트코인이 11월 급락 후 6만 달러선 반등을 시도 중</td>
+            <td class="warn-txt">→ 중립</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ⑤ 핵심 체크리스트 (해설) -->
+<div class="section">
+  <h2>⑤ 오늘 장 핵심 체크리스트</h2>
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>☑️ <strong>엔비디아·AI 반도체주 흐름</strong> — 나스닥 약세의 핵심 원인이라 국내 반도체 투자심리에 직결됩니다.</li>
+        
+        <li>☑️ <strong>이달 금리 결정 전망</strong> — 금리 인상 기대가 커 위험자산 선호와 달러 방향에 영향을 줄 수 있습니다.</li>
+        
+        <li>☑️ <strong>원/달러 환율</strong> — 달러 강세 전망이 확대돼 외국인 수급에 변수가 될 수 있습니다.</li>
+        
+        <li>☑️ <strong>코스피·코스닥 수급 차별화</strong> — 대형주 강세와 코스닥 약세가 이어질지 확인이 필요합니다.</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-03 02:42 KST</div>
+
+
+</body>
+</html>
