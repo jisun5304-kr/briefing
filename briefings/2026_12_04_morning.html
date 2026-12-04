@@ -46,12 +46,12 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 
 <!-- ① 한 줄 요약 -->
 <div class="section">
-  <div class="card bar-warn">
+  <div class="card bar-down">
     <div class="card-inner">
       <div style="font-size:12px;color:var(--dim);margin-bottom:4px">🌅 오전 브리핑 · 12/4 (금) 07:30</div>
-      <div style="font-size:16px;font-weight:700;margin-bottom:6px">⚖️ 美 증시 혼조 마감, 엔비디아 약세 속 반도체·보안주는 강세</div>
-      <div style="font-size:13px;color:var(--dim)">밤사이 뉴욕증시는 젠슨 황 청문회와 AI발 보안 우려가 겹치며 혼조로 마감했다. 나스닥은 +0.34%, S&amp;P 500은 +0.06% 올랐지만 다우존스는 -0.20%로 8거래일 만에 하락했다. 엔비디아는 약세였으나 AMD 등 반도체주와 양자내성암호 전환 이슈를 받은 보안주가 강세를 보였다. 국내 증시는 코스피가 +1.22% 오른 5,349로 마감해 6천피 회복 기대가 이어지는 가운데, 원/달러 환율은 -0.73% 내린 1,318원을 기록했다. 오늘 국내장은 美 반도체 흐름과 외국인 수급이 방향을 가를 전망이다.</div>
-      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 엔비디아·AMD 등 반도체주 흐름, 보안주 급등세 지속 여부, 환율 하락세와 외국인 수급</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">📉 오픈AI 쇼크에 아시아 증시 급락, 코스피·코스닥 5%대 하락</div>
+      <div style="font-size:13px;color:var(--dim)">밤사이 미국 증시는 S&amp;P 500이 ▲0.06%, 나스닥이 ▲0.34%로 보합권 상승 마감했고 다우존스는 ▼0.20%로 소폭 밀렸습니다. 다만 개장 전에는 오픈AI 매출 목표 미달 소식에 AI 투자심리가 급랭하며 나스닥100 선물이 2%대 하락했다는 보도가 있어, 장중 변동성이 컸던 것으로 보입니다. 이 충격이 아시아 증시에 일제히 번지며 코스피는 ▼5.01%(5,242), 코스닥은 ▼5.92%(711.39)로 급락했습니다. 비트코인 급락 등 &#39;양자컴퓨터·AI의 암호체계 위협&#39; 우려까지 겹쳐 위험자산 회피 분위기가 강해졌고, 원/달러 환율은 1,322원으로 ▼0.23%를 기록했습니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 오픈AI 관련 AI 투자 우려의 확산 여부, 코스피·코스닥 급락 이후 반등 또는 추가 하락 여부, 비트코인 등 가상자산 변동성과 위험선호 회복 가능성</div>
     </div>
   </div>
 </div>
@@ -66,7 +66,7 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
       <div class="index-name">S&amp;P 500</div>
       <div class="index-val">7,406</div>
       <div class="index-chg up">▲ +0.06%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">소폭 상승, 혼조 속 방어적 마감</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">개장 전 약세에도 보합권 상승 마감, 지수 방어력 확인</div>
     </div>
     
     <div class="index-card up">
@@ -74,7 +74,7 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
       <div class="index-name">나스닥</div>
       <div class="index-val">24,773</div>
       <div class="index-chg up">▲ +0.34%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">엔비디아 약세에도 반도체·보안주 힘입어 상승</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">AI 우려 속에서도 소폭 상승, 선물 급락 대비 낙폭 만회</div>
     </div>
     
     <div class="index-card down">
@@ -82,31 +82,31 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
       <div class="index-name">다우존스</div>
       <div class="index-val">51,157</div>
       <div class="index-chg down">▼ -0.20%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">8거래일 만에 하락 전환</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">소폭 하락, 대형 가치주 중심 관망세</div>
     </div>
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card down">
+      <div class="signal down"></div>
       <div class="index-name">코스피</div>
-      <div class="index-val">5,349</div>
-      <div class="index-chg up">▲ +1.22%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">강세 흐름 이어가며 6천피 회복 기대</div>
+      <div class="index-val">5,242</div>
+      <div class="index-chg down">▼ -5.01%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">오픈AI 쇼크에 아시아 증시와 동반 급락, 변동성 확대</div>
     </div>
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card down">
+      <div class="signal down"></div>
       <div class="index-name">코스닥</div>
-      <div class="index-val">732.20</div>
-      <div class="index-chg up">▲ +0.07%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">보합권 소폭 상승, 대형주 대비 상승세 제한적</div>
+      <div class="index-val">711.39</div>
+      <div class="index-chg down">▼ -5.92%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">코스피보다 낙폭이 커 성장주 투심 위축 부각</div>
     </div>
     
     <div class="index-card down">
       <div class="signal down"></div>
       <div class="index-name">USD/KRW</div>
-      <div class="index-val">1,318</div>
-      <div class="index-chg down">▼ -0.73%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">원화 강세로 환율 하락, 수급 부담 완화</div>
+      <div class="index-val">1,322</div>
+      <div class="index-chg down">▼ -0.23%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">위험회피 속에서도 원화는 소폭 강세 흐름</div>
     </div>
     
   </div>
@@ -119,17 +119,17 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>🇺🇸 <strong>젠슨 황 청문회</strong> — 청문회 소화 과정에서 엔비디아가 약세를 보이며 뉴욕증시가 혼조 마감</li>
+        <li>🤖 <strong>오픈AI 매출 목표 미달</strong> — AI 투자 수익성 우려로 네오클라우드주가 급락하며 AI 투자심리가 위축</li>
         
-        <li>🔐 <strong>AI발 보안 위협·양자내성암호</strong> — 암호 체계 전환 촉구 보도에 보안주가 급등, 다우는 8거래일 만에 하락</li>
+        <li>🌏 <strong>아시아 증시 동반 급락</strong> — 오픈AI 쇼크가 아시아 증시 전반으로 확산, 국내 증시도 큰 폭 하락</li>
         
-        <li>💾 <strong>반도체주 선별 강세</strong> — AMD, NXPI, 샌디스크 등이 급등하며 반도체 ETF 강세, 엔비디아와 차별화</li>
+        <li>₿ <strong>비트코인 급락·암호체계 우려</strong> — AI·양자컴퓨터가 암호체계를 위협할 수 있다는 공포에 가상자산 약세, 메타플래닛은 보유 비트코인 처분 여지 확보</li>
         
-        <li>🪙 <strong>비트코인 급락</strong> — 위험자산 투자심리에 부담을 줄 수 있어 변동성 확대 가능성</li>
+        <li>🏛️ <strong>트럼프 금리인하 압박</strong> — 통화정책 블랙아웃 기간에도 연준 인선 관련 발언으로 금리인하 압박, 정책 불확실성 요인</li>
         
-        <li>🇰🇷 <strong>국내 반도체 대형주 회복</strong> — 삼성전자 20만전자, SK하이닉스 130만닉스 회복 속 6천피 탈환 여부에 관심</li>
+        <li>🇯🇵 <strong>키옥시아 대규모 자사주 매입</strong> — 자사주 매입과 미국 ADS 상장 추진으로 반도체 메모리 업황·밸류에이션 관심 가능성</li>
         
-        <li>🇨🇳 <strong>中 반도체 투자와 美 규제</strong> — CXMT의 AI 칩 설계사 투자 소식으로 글로벌 반도체 공급망 경쟁 부각</li>
+        <li>📊 <strong>앤트로픽 나스닥100 입성</strong> — 상장 한 달 만의 지수 편입으로 AI 관련 수급 변화에 주목</li>
         
       </ul>
     </div>
@@ -149,38 +149,32 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
           
           <tr>
             <td>반도체</td>
-            <td>AMD·반도체 ETF 강세가 국내 반도체주 투자심리에 우호적일 전망</td>
-            <td class="up-txt">▲ 강세 전망</td>
+            <td>AI 투자 우려 직격, 낙폭 이후 변동성 확대 가능성</td>
+            <td class="down-txt">▼ 약세 전망</td>
           </tr>
           
           <tr>
-            <td>삼성전자</td>
-            <td>20만전자 회복 이후 추가 상승 지속 여부 주목</td>
-            <td class="up-txt">▲ 강세 전망</td>
-          </tr>
-          
-          <tr>
-            <td>SK하이닉스</td>
-            <td>130만닉스 회복, 엔비디아 약세는 부담 요인</td>
-            <td class="warn-txt">→ 중립</td>
-          </tr>
-          
-          <tr>
-            <td>보안·암호 관련주</td>
-            <td>양자내성암호 전환 촉구로 美 보안주 급등, 국내 관련주 동조 가능성</td>
-            <td class="up-txt">▲ 강세 전망</td>
-          </tr>
-          
-          <tr>
-            <td>빅테크·소프트웨어</td>
-            <td>마이크로소프트 등 빅테크 약세 부각, AI 보안 우려 확산 가능성</td>
-            <td class="down-txt">▼ 약세 우려</td>
+            <td>AI·클라우드 인프라</td>
+            <td>오픈AI 매출 목표 미달로 네오클라우드주 급락, 투자심리 회복 여부가 관건</td>
+            <td class="down-txt">▼ 약세 전망</td>
           </tr>
           
           <tr>
             <td>가상자산 관련주</td>
-            <td>비트코인 폭락 여파로 변동성 확대 가능성</td>
-            <td class="down-txt">▼ 약세 우려</td>
+            <td>비트코인 급락과 기업 보유분 처분 우려가 부담</td>
+            <td class="down-txt">▼ 약세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>K뷰티·화장품</td>
+            <td>수출 성과와 해외 유통망 확장 기대로 상대적 선방 가능성</td>
+            <td class="up-txt">▲ 강세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>ETF(반도체·국고채)</td>
+            <td>반도체·커버드콜·국고채 ETF 5종 상장 예정, 안전자산 선호 시 국고채 관심 가능성</td>
+            <td class="warn-txt">→ 중립</td>
           </tr>
           
         </tbody>
@@ -196,13 +190,13 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>☑️ <strong>엔비디아 및 청문회 후속 보도</strong> — 청문회 결과가 AI·반도체 업종 투자심리에 미칠 영향 확인</li>
+        <li>☑️ <strong>오픈AI 관련 추가 소식</strong> — AI 투자 사이클 우려가 확대되는지 가늠할 핵심 변수</li>
         
-        <li>☑️ <strong>코스피 6천피 도전 여부</strong> — 삼성전자·SK하이닉스 등 대형주의 상승 지속이 지수 방향의 관건</li>
+        <li>☑️ <strong>국내 증시 낙폭 과대 반등 여부</strong> — 코스피·코스닥 급락 후 외국인·기관 수급 변화를 확인할 필요</li>
         
-        <li>☑️ <strong>원/달러 환율 추이</strong> — 환율 안정 시 외국인 수급 개선 기대</li>
+        <li>☑️ <strong>비트코인 등 가상자산 흐름</strong> — 위험자산 선호 심리를 보여주는 보조 지표</li>
         
-        <li>☑️ <strong>보안주 급등 지속성</strong> — 단기 급등 후 차익실현 가능성 점검</li>
+        <li>☑️ <strong>연준 인사·금리인하 관련 발언</strong> — 정책 기대 변화가 환율과 증시에 미치는 영향 점검</li>
         
       </ul>
     </div>
@@ -210,7 +204,7 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 </div>
 
 
-<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-04 06:41 KST</div>
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-04 20:10 KST</div>
 
 
 </body>
