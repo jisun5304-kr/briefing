@@ -3956,6 +3956,13 @@
     "label": "2026년 12월 8일 (화)",
     "sessions": [
       {
+        "time": "07:30",
+        "emoji": "🌅",
+        "period": "오전",
+        "ready": true,
+        "file": "briefings/2026_12_08_morning.html"
+      },
+      {
         "time": "16:00",
         "emoji": "☀️",
         "period": "오후",
