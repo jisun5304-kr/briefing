@@ -4058,5 +4058,18 @@
         "file": "briefings/2026_12_11_night.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "label": "2026년 12월 12일 (토)",
+    "sessions": [
+      {
+        "time": "16:00",
+        "emoji": "☀️",
+        "period": "오후",
+        "ready": true,
+        "file": "briefings/2026_12_12_afternoon.html"
+      }
+    ]
   }
 ]
