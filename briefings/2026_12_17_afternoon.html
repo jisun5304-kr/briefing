@@ -46,12 +46,12 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 
 <!-- ① 한 줄 요약 -->
 <div class="section">
-  <div class="card bar-warn">
+  <div class="card bar-up">
     <div class="card-inner">
       <div style="font-size:12px;color:var(--dim);margin-bottom:4px">☀️ 오후 브리핑 · 12/17 (목) 16:00</div>
-      <div style="font-size:16px;font-weight:700;margin-bottom:6px">⚖️ 美 3대 지수 동반 상승 vs 코스피 약세, 5천피 방어가 관건</div>
-      <div style="font-size:13px;color:var(--dim)">미국 증시는 S&amp;P 500 +0.77%, 나스닥 +0.84%, 다우존스 +0.40%로 동반 상승했다. 반면 코스피는 -2.36%(5,010)로 밀렸고 코스닥은 +0.86%(740.52)로 엇갈렸다. USD/KRW는 +2.50%(1,356)로 급등해 외국인 수급 부담이 커진 모습이다. 뉴스상 코스피는 장중 5천피 붕괴 위기를 넘기며 5천선을 지켜왔고 외국인 9거래일 연속 매도 흐름이 이어지고 있어, 지수 방어 여부가 핵심 변수다. 일부 기사 수치와 집계 시점 차이가 있을 수 있어 최종 마감 수치는 확인이 필요하다.</div>
-      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 코스피 5,000선 방어 여부, 외국인 순매도 지속 여부, 원/달러 환율 안정 여부, 삼성전자·SK하이닉스 등 반도체 수급</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">📈 반도체 호재에 코스피 5,100선 회복, 기관 매수가 이끌었다</div>
+      <div style="font-size:13px;color:var(--dim)">코스피는 2.26% 오른 5,154로 마감하며 3거래일 만에 5,100선을 회복했습니다. 반도체 호재 속에 삼성전자·SK하이닉스가 강세를 보였고, 기관 순매수가 상승을 주도한 것으로 보도됐습니다. 코스닥도 1.49% 상승한 743.46으로 동반 강세였습니다. 미국 증시는 S&amp;P 500 +1.17%, 나스닥 +1.48%로 기술주 중심 상승 흐름을 이어갔고, 원/달러 환율은 1,346원으로 소폭 올랐습니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 외국인 매매 전환 여부, 반도체 대형주 강세 지속 가능성, 원/달러 환율 1,340원대 흐름</div>
     </div>
   </div>
 </div>
@@ -64,49 +64,49 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="index-card up">
       <div class="signal up"></div>
       <div class="index-name">S&amp;P 500</div>
-      <div class="index-val">6,947</div>
-      <div class="index-chg up">▲ +0.77%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">나스닥과 함께 동반 상승, 위험선호 회복</div>
+      <div class="index-val">6,974</div>
+      <div class="index-chg up">▲ +1.17%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">기술주 중심 강세, 상승 흐름 지속</div>
     </div>
     
     <div class="index-card up">
       <div class="signal up"></div>
       <div class="index-name">나스닥</div>
-      <div class="index-val">23,300</div>
-      <div class="index-chg up">▲ +0.84%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">기술주 반등이 상승 주도</div>
+      <div class="index-val">23,448</div>
+      <div class="index-chg up">▲ +1.48%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">반도체·AI 관련주 호조로 상승폭 가장 큼</div>
     </div>
     
     <div class="index-card up">
       <div class="signal up"></div>
       <div class="index-name">다우존스</div>
-      <div class="index-val">47,906</div>
-      <div class="index-chg up">▲ +0.40%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">상대적으로 완만한 상승</div>
+      <div class="index-val">47,916</div>
+      <div class="index-chg up">▲ +0.43%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">상승했으나 상대적으로 완만한 오름세</div>
     </div>
     
-    <div class="index-card down">
-      <div class="signal down"></div>
+    <div class="index-card up">
+      <div class="signal up"></div>
       <div class="index-name">코스피</div>
-      <div class="index-val">5,010</div>
-      <div class="index-chg down">▼ -2.36%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">5천선 방어 공방, 외국인 매도 부담</div>
+      <div class="index-val">5,154</div>
+      <div class="index-chg up">▲ +2.26%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">기관 매수에 5,100선 3거래일 만에 회복</div>
     </div>
     
     <div class="index-card up">
       <div class="signal up"></div>
       <div class="index-name">코스닥</div>
-      <div class="index-val">740.52</div>
-      <div class="index-chg up">▲ +0.86%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">코스피와 달리 반등</div>
+      <div class="index-val">743.46</div>
+      <div class="index-chg up">▲ +1.49%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">대형주 훈풍에 동반 상승</div>
     </div>
     
     <div class="index-card up">
       <div class="signal up"></div>
       <div class="index-name">USD/KRW</div>
-      <div class="index-val">1,356</div>
-      <div class="index-chg up">▲ +2.50%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">급등하며 원화 약세 압력 확대</div>
+      <div class="index-val">1,346</div>
+      <div class="index-chg up">▲ +0.39%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">소폭 상승, 1,340원대 등락 지속</div>
     </div>
     
   </div>
@@ -119,17 +119,17 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>🇺🇸 <strong>美 기술주 반등</strong> — 나스닥이 1%대 상승 출발했다는 보도가 있었고, 기술주 중심으로 투자심리가 개선되는 모습</li>
+        <li>💾 <strong>반도체 호재</strong> — 반도체 호재에 삼성전자·SK하이닉스가 강세를 보이며 코스피 상승을 견인했다는 보도.</li>
         
-        <li>🧑‍💼 <strong>외국인 매도 지속</strong> — 외국인이 9거래일째 순매도하며 코스피 상단을 제약하고 있음</li>
+        <li>🏦 <strong>기관 순매수</strong> — 기관 매수세가 지수 상승의 주된 동력으로 거론됨.</li>
         
-        <li>💱 <strong>원/달러 환율 부담</strong> — 환율 상승이 외국인 수급과 대형주 투자심리에 부담 요인으로 작용할 가능성</li>
+        <li>🌏 <strong>외국인 매도 vs 호재</strong> — 열흘째 순매도하던 외국인에도 불구하고 호재가 상승을 이끈 것으로 해석되며, 수급 전환 여부가 관건.</li>
         
-        <li>🏭 <strong>삼성전자 美 투자 확대</strong> — 텍사스 투자 확대 및 2나노 팹 추가 소식이 반도체 업종 관심을 높일 전망</li>
+        <li>🍎 <strong>애플·마이크론 메모리 협력</strong> — 애플이 미국산 메모리 구매 약정 및 마이크론과 협력을 확대한다는 소식, 메모리 업황 기대 요인.</li>
         
-        <li>💰 <strong>SK하이닉스 자사주 매입 종료</strong> — 20조 규모 자사주 매입 종료가 수급에 미칠 영향에 시장 주목</li>
+        <li>🇺🇸 <strong>미국 이벤트 집중</strong> — BOE·ECB 통화정책 결정과 미 정부 인사 발언이 겹친 밤으로, 변동성 확대 가능성.</li>
         
-        <li>📉 <strong>고점 논란</strong> — 증권사들이 내년에도 고점을 넘기 어렵다는 신중론을 내놓으며 상승 모멘텀 점검 필요</li>
+        <li>₿ <strong>비트코인 반등</strong> — 비트코인이 4만4000달러대를 회복하고 현물 ETF 자금 유입이 이어지며 위험선호 심리에 우호적.</li>
         
       </ul>
     </div>
@@ -149,38 +149,32 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
           
           <tr>
             <td>삼성전자</td>
-            <td>美 텍사스 투자 확대, 기관 순매수 3일 연속 1위</td>
+            <td>반도체 호재와 기관 매수 속 강세, 메모리 협력 소식 수혜 가능성</td>
             <td class="up-txt">▲ 강세 전망</td>
           </tr>
           
           <tr>
             <td>SK하이닉스</td>
-            <td>자사주 매입 종료 후 수급 변화 주목</td>
-            <td class="warn-txt">→ 중립</td>
+            <td>메모리 업황 기대감과 반도체 훈풍 지속 여부 주목</td>
+            <td class="up-txt">▲ 강세 전망</td>
           </tr>
           
           <tr>
-            <td>SK스퀘어</td>
-            <td>기관 매수·외국인 매도로 수급 엇갈림</td>
-            <td class="warn-txt">→ 중립</td>
-          </tr>
-          
-          <tr>
-            <td>두산에너빌리티</td>
-            <td>코스피 반등 국면에서 상승, 에너지·원전 관심 지속</td>
+            <td>반도체 소부장</td>
+            <td>대형 반도체주 강세에 따른 동반 상승 가능성</td>
             <td class="up-txt">▲ 강세 가능성</td>
           </tr>
           
           <tr>
-            <td>삼성전기</td>
-            <td>반도체·부품 업황 기대 속 강세 흐름</td>
-            <td class="up-txt">▲ 강세 가능성</td>
+            <td>네이버·카카오</td>
+            <td>AI 신사업 승부수에도 주가 부담이 이어진다는 평가</td>
+            <td class="warn-txt">→ 중립</td>
           </tr>
           
           <tr>
-            <td>로봇 관련주</td>
-            <td>레인보우로보틱스 하락 등 차익실현 압력</td>
-            <td class="down-txt">▼ 약세 우려</td>
+            <td>가상자산 관련주</td>
+            <td>비트코인 반등과 ETF 자금 유입에 따른 투자심리 개선 가능성</td>
+            <td class="up-txt">▲ 관심</td>
           </tr>
           
         </tbody>
@@ -196,13 +190,13 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>☑️ <strong>코스피 5,000선 지지 여부</strong> — 심리적 지지선 이탈 시 변동성 확대 가능성</li>
+        <li>☑️ <strong>외국인 수급 전환</strong> — 열흘째 이어진 순매도가 멈추는지가 지수 추가 상승의 관건.</li>
         
-        <li>☑️ <strong>외국인 수급 전환 여부</strong> — 9거래일 연속 매도 흐름이 멈추는지가 지수 방향의 관건</li>
+        <li>☑️ <strong>반도체 대형주 흐름</strong> — 삼성전자·SK하이닉스가 지수 상승을 좌우하므로 강세 지속 여부 확인.</li>
         
-        <li>☑️ <strong>원/달러 환율 추이</strong> — 환율 급등이 이어지면 외국인 매도 압력이 커질 수 있음</li>
+        <li>☑️ <strong>BOE·ECB 결과</strong> — 주요국 통화정책 결과가 글로벌 위험자산 선호에 영향을 줄 수 있음.</li>
         
-        <li>☑️ <strong>美 기술주 흐름</strong> — 나스닥 강세가 국내 반도체주로 이어지는지 확인</li>
+        <li>☑️ <strong>원/달러 환율</strong> — 환율 상승 시 외국인 수급에 부담이 될 수 있어 1,340원대 흐름 점검.</li>
         
       </ul>
     </div>
@@ -210,7 +204,7 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 </div>
 
 
-<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-17 02:52 KST</div>
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-17 23:06 KST</div>
 
 
 </body>
