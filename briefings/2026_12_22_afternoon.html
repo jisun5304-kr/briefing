@@ -46,12 +46,12 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 
 <!-- ① 한 줄 요약 -->
 <div class="section">
-  <div class="card bar-warn">
+  <div class="card bar-down">
     <div class="card-inner">
       <div style="font-size:12px;color:var(--dim);margin-bottom:4px">☀️ 오후 브리핑 · 12/22 (화) 16:00</div>
-      <div style="font-size:16px;font-weight:700;margin-bottom:6px">📊 미국 증시 강세 속 코스피 보합권, 코스닥·원화는 상대적 강세</div>
-      <div style="font-size:13px;color:var(--dim)">간밤 미국 증시는 S&amp;P 500 +0.35%, 다우존스 +0.30%, 나스닥 +0.10%로 동반 상승하며 연속 상승세를 이어갔습니다. 국내에서는 코스피가 5,150으로 -0.06%의 보합권 등락에 그친 반면 코스닥은 746.92로 +0.47% 올랐습니다. USD/KRW는 1,335로 -0.31% 내려 원화 강세 흐름을 보였습니다. 산타랠리 기대감과 기관 수급, 반도체·자동차 등 대형주 움직임이 시장의 핵심 맥락으로 거론되고 있으며, 일부 기사 수치는 집계 시점에 따라 차이가 있을 수 있어 확인이 필요합니다.</div>
-      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 산타랠리 지속 여부, 기관·외국인 수급 방향, 원/달러 환율 안정 여부</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">📉 美 반도체 수출통제 불확실성에 코스피 5,200선 이탈</div>
+      <div style="font-size:13px;color:var(--dim)">코스피는 2.21% 내린 5,173, 코스닥은 1.97% 내린 744.27로 마감하며 국내 증시가 동반 약세를 보였습니다. 미국의 반도체 수출통제 법안을 둘러싼 불확실성과 금리 부담이 겹치며 반등 흐름이 꺾였고, 외국인은 13일 연속 순매도를 이어간 것으로 보도됐습니다. 앞선 미국 증시에서도 반도체주 약세로 나스닥(-1.18%)과 S&amp;P 500(-0.56%)이 하락한 반면 다우존스(+0.01%)는 보합이었습니다. USD/KRW는 1,338원으로 0.33% 내려, 주가 약세 속에서도 원화는 강세를 나타냈습니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 美 반도체 수출통제 법안 후속 논의와 각국 대응, 외국인 순매도 지속 여부, 개장하는 미국 반도체주의 낙폭 진정 여부</div>
     </div>
   </div>
 </div>
@@ -61,52 +61,52 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
   <h2>② 주요 지수 <span style="font-size:11px;font-weight:400;color:var(--dim)">(국내 장중·마감 기준)</span></h2>
   <div class="index-grid">
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card down">
+      <div class="signal down"></div>
       <div class="index-name">S&amp;P 500</div>
-      <div class="index-val">7,327</div>
-      <div class="index-chg up">▲ +0.35%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">연속 상승세 이어가며 안정적 흐름</div>
+      <div class="index-val">7,308</div>
+      <div class="index-chg down">▼ -0.56%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">반도체주 부진에 약세</div>
     </div>
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card down">
+      <div class="signal down"></div>
       <div class="index-name">나스닥</div>
-      <div class="index-val">24,912</div>
-      <div class="index-chg up">▲ +0.10%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">상승폭은 제한적, 일부 AI 관련주 변동성 유의</div>
+      <div class="index-val">24,722</div>
+      <div class="index-chg down">▼ -1.18%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">엔비디아 등 반도체주 급락 직격</div>
     </div>
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card flat">
+      <div class="signal flat"></div>
       <div class="index-name">다우존스</div>
-      <div class="index-val">49,722</div>
-      <div class="index-chg up">▲ +0.30%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">경기민감주 중심으로 견조한 상승</div>
+      <div class="index-val">49,805</div>
+      <div class="index-chg flat">+0.01%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">기술주 비중이 낮아 상대적 선방</div>
     </div>
     
     <div class="index-card down">
       <div class="signal down"></div>
       <div class="index-name">코스피</div>
-      <div class="index-val">5,150</div>
-      <div class="index-chg down">▼ -0.06%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">보합권 등락, 대형주 중심 수급 공방</div>
+      <div class="index-val">5,173</div>
+      <div class="index-chg down">▼ -2.21%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">수출통제 우려와 외국인 매도에 5,200선 이탈</div>
     </div>
     
-    <div class="index-card up">
-      <div class="signal up"></div>
+    <div class="index-card down">
+      <div class="signal down"></div>
       <div class="index-name">코스닥</div>
-      <div class="index-val">746.92</div>
-      <div class="index-chg up">▲ +0.47%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">중소형주 강세로 코스피 대비 상대 우위</div>
+      <div class="index-val">744.27</div>
+      <div class="index-chg down">▼ -1.97%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">개인 매수에도 동반 약세</div>
     </div>
     
     <div class="index-card down">
       <div class="signal down"></div>
       <div class="index-name">USD/KRW</div>
-      <div class="index-val">1,335</div>
-      <div class="index-chg down">▼ -0.31%</div>
-      <div style="font-size:11px;color:var(--dim);margin-top:2px">원화 강세 흐름, 1,330원대 안착 여부 주목</div>
+      <div class="index-val">1,338</div>
+      <div class="index-chg down">▼ -0.33%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">증시 약세에도 원화 강세</div>
     </div>
     
   </div>
@@ -119,17 +119,17 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>🎄 <strong>산타랠리 기대감</strong> — 연말 계절적 강세 기대가 투자심리를 지지하는 모습</li>
+        <li>🇺🇸 <strong>美 반도체 수출통제 법안</strong> — &#39;매치법&#39; 통과 보도에 AI·반도체 공급망 불확실성이 확대</li>
         
-        <li>🇺🇸 <strong>미국 증시 연속 상승</strong> — 뉴욕증시가 4거래일 연속 상승했다는 보도, 위험선호 지속 가능성</li>
+        <li>🌏 <strong>주요국 반발</strong> — 한국·일본·유럽에 비상이 걸리고 중국도 반발해, 통상 갈등이 번질 가능성</li>
         
-        <li>🏦 <strong>기관 매수세</strong> — 마감 시황 기사에서 기관 순매수가 지수를 떠받친 것으로 언급</li>
+        <li>💻 <strong>美 반도체주 급락</strong> — 엔비디아·마이크론 등의 약세가 국내 반도체 투자심리에 부담</li>
         
-        <li>📉 <strong>국고채 금리 하락</strong> — 3년물 등 국채 금리 하락, 증시에는 우호적일 가능성</li>
+        <li>💸 <strong>외국인 연속 순매도</strong> — 코스피에서 13일째 &#39;팔자&#39;가 이어지며 수급 부담 지속</li>
         
-        <li>🤖 <strong>AI 관련주 변동성</strong> — 앤트로픽 급락 보도 등으로 AI 섹터 단기 변동성 확대 가능성</li>
+        <li>🏦 <strong>금리 부담</strong> — 금리 부담이 성장주 밸류에이션을 압박하는 요인으로 지목</li>
         
-        <li>🌐 <strong>한미 관계·통상 이슈</strong> — 정상회담 평가와 주한미군 관련 보도 등 대외 불확실성 점검 필요</li>
+        <li>💱 <strong>원·달러 환율 하락</strong> — 원화 강세가 외국인 수급 개선으로 이어질지는 확인 필요</li>
         
       </ul>
     </div>
@@ -149,32 +149,26 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
           
           <tr>
             <td>삼성전자</td>
-            <td>반도체 대형주, 뉴욕 대중 수출 관련 보도와 함께 주가 강세가 언급됨</td>
-            <td class="up-txt">▲ 강세 전망</td>
+            <td>수출통제 불확실성과 美 반도체주 약세의 영향권. CES 2027 신제품 공개 소식보다 업황 변수가 우선할 전망</td>
+            <td class="down-txt">▼ 약세 전망</td>
           </tr>
           
           <tr>
-            <td>현대차</td>
-            <td>자동차 대형주로 시장 내 관심 확대</td>
-            <td class="up-txt">▲ 강세 전망</td>
+            <td>SK하이닉스</td>
+            <td>AI 반도체 수요와 직결돼 엔비디아 주가와 규제 흐름에 민감</td>
+            <td class="down-txt">▼ 약세 전망</td>
           </tr>
           
           <tr>
-            <td>두산에너빌리티</td>
-            <td>산타랠리 기대와 함께 상승 탄력이 거론됨</td>
-            <td class="up-txt">▲ 강세 전망</td>
+            <td>반도체 장비·소재</td>
+            <td>수출통제 범위에 따라 대중국 사업에 영향이 생길 가능성</td>
+            <td class="down-txt">▼ 변동성 주의</td>
           </tr>
           
           <tr>
-            <td>삼성바이오로직스</td>
-            <td>바이오 대형주, 지수 상승 국면에서 상대적 약세 보도</td>
-            <td class="warn-txt">→ 중립</td>
-          </tr>
-          
-          <tr>
-            <td>레버리지 ETF</td>
-            <td>상장폐지 논의 등 제도 이슈로 변동성 우려</td>
-            <td class="down-txt">▼ 약세 가능성</td>
+            <td>우주·양자 테마</td>
+            <td>AP위성·퀀텀레일 등이 상한가 종목으로 거론. 단기 급등에 따른 변동성 유의</td>
+            <td class="warn-txt">→ 종목별 차별화</td>
           </tr>
           
         </tbody>
@@ -190,13 +184,13 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
     <div class="card-inner">
       <ul class="bullet-list">
         
-        <li>☑️ <strong>기관·외국인 수급</strong> — 지수 방향을 좌우하는 대형주 수급 지속 여부 확인</li>
+        <li>☑️ <strong>수출통제 법안 세부 내용</strong> — 적용 대상과 시행 일정에 따라 국내 반도체 기업의 영향 범위가 달라질 수 있음</li>
         
-        <li>☑️ <strong>원/달러 환율</strong> — 원화 강세 흐름이 외국인 자금 유입으로 이어질지 점검</li>
+        <li>☑️ <strong>외국인 수급 전환 여부</strong> — 연속 순매도가 멈춰야 지수 반등의 신뢰도가 높아질 전망</li>
         
-        <li>☑️ <strong>미국 증시 흐름</strong> — 연속 상승 후 차익실현 가능성 및 AI 관련주 변동성</li>
+        <li>☑️ <strong>미국 반도체주 흐름</strong> — 엔비디아·마이크론의 반응이 다음 거래일 국내 투자심리를 좌우할 가능성</li>
         
-        <li>☑️ <strong>연말 배당·수급 이벤트</strong> — 연말 시즌 특유의 수급 변화가 지수에 미칠 영향</li>
+        <li>☑️ <strong>금리·환율 동향</strong> — 금리 부담 완화와 원화 강세 지속 여부가 수급에 영향</li>
         
       </ul>
     </div>
@@ -204,7 +198,7 @@ window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document
 </div>
 
 
-<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-22 01:45 KST</div>
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-22 23:52 KST</div>
 
 
 </body>
