@@ -4238,6 +4238,13 @@
     "label": "2026년 12월 23일 (수)",
     "sessions": [
       {
+        "time": "07:30",
+        "emoji": "🌅",
+        "period": "오전",
+        "ready": true,
+        "file": "briefings/2026_12_23_morning.html"
+      },
+      {
         "time": "23:00",
         "emoji": "🌙",
         "period": "밤",
