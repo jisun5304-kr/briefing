@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시황 브리핑 — 12/25 (금) 오후</title>
+<style>
+:root{--bg:#f5f5f3;--surface:#fff;--border:#e0e0dc;--thead:#f0f0ee;--row-hover:#f8f8f6;--text:#222;--dim:#666;--muted:#aaa;--summary-bg:#eff6ff;--summary-border:#93c5fd;--summary-text:#1e3a5f;--card-shadow:0 1px 4px rgba(0,0,0,.06);--up:#16a34a;--up-bg:rgba(22,163,74,.08);--down:#dc2626;--down-bg:rgba(220,38,38,.08);--info:#3b82f6;--info-bg:rgba(59,130,246,.08);--warn:#d97706;--warn-bg:rgba(217,119,6,.08)}
+html.dark{--bg:#0b1120;--surface:#131e33;--border:#1e2e4a;--thead:#0f1928;--row-hover:#1a2940;--text:#dce6f5;--dim:#8fa4c0;--muted:#5a7090;--summary-bg:rgba(59,130,246,.08);--summary-border:#3b82f6;--summary-text:#dce6f5;--card-shadow:0 1px 4px rgba(0,0,0,.3);--up:#4ade80;--up-bg:rgba(74,222,128,.10);--down:#f87171;--down-bg:rgba(248,113,113,.10);--info:#3b82f6;--info-bg:rgba(59,130,246,.10);--warn:#fbbf24;--warn-bg:rgba(251,191,36,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;line-height:1.6;padding:16px}
+h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;box-shadow:var(--card-shadow);position:relative;margin-bottom:12px}
+.card.bar-up::before,.card.bar-down::before,.card.bar-info::before,.card.bar-warn::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.card.bar-up::before{background:var(--up)}.card.bar-down::before{background:var(--down)}.card.bar-info::before{background:var(--info)}.card.bar-warn::before{background:var(--warn)}
+.card-inner{padding-left:8px}
+.index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:600px){.index-grid{grid-template-columns:1fr}}
+.index-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;position:relative}
+.index-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.index-card.up::before{background:var(--up)}.index-card.down::before{background:var(--down)}.index-card.flat::before{background:var(--warn)}
+.signal{position:absolute;top:10px;right:10px;width:10px;height:10px;border-radius:50%}
+.signal.up{background:var(--up);box-shadow:0 0 8px rgba(74,222,128,.5)}.signal.down{background:var(--down);box-shadow:0 0 8px rgba(248,113,113,.5)}.signal.flat{background:var(--warn);box-shadow:0 0 8px rgba(251,191,36,.5)}
+.index-name{font-size:11px;color:var(--dim);margin-bottom:4px;font-weight:600}
+.index-val{font-size:20px;font-weight:700}
+.index-chg{font-size:13px;font-weight:600;margin-top:2px}
+.index-chg.up{color:var(--up)}.index-chg.down{color:var(--down)}.index-chg.flat{color:var(--warn)}
+.section{margin-bottom:20px}
+.bullet-list{list-style:none;padding:0}
+.bullet-list li{padding:5px 0;border-bottom:1px solid var(--border);font-size:13px}
+.bullet-list li:last-child{border-bottom:none}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--thead);color:var(--dim);font-size:11px;font-weight:600;padding:7px 10px;text-align:left}
+td{padding:7px 10px;border-bottom:1px solid var(--border)}
+tr:hover td{background:var(--row-hover)}
+.up-txt{color:var(--up);font-weight:600}.down-txt{color:var(--down);font-weight:600}.warn-txt{color:var(--warn);font-weight:600}
+.disclaimer{margin-top:24px;padding:10px 14px;border-radius:6px;background:var(--thead);color:var(--muted);font-size:11.5px;text-align:center}
+</style>
+<script>
+const params=new URLSearchParams(location.search);
+if(params.get('theme')==='dark') document.documentElement.classList.add('dark');
+window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document.documentElement.classList.toggle('dark',e.data.theme==='dark');}});
+</script>
+</head>
+<body>
+
+<!-- ① 한 줄 요약 -->
+<div class="section">
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <div style="font-size:12px;color:var(--dim);margin-bottom:4px">☀️ 오후 브리핑 · 12/25 (금) 16:00</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">🎄 성탄절 휴장 속 점검: 코스피 5,200선 방어, 반도체 규제는 부담</div>
+      <div style="font-size:13px;color:var(--dim)">성탄절인 오늘은 국내 증시가 휴장해, 지수는 직전 거래일 흐름을 기준으로 점검합니다. 코스피는 5,246(+0.44%)으로 올랐지만 코스닥은 737.23(-0.45%)으로 내려 시장 내 온도차가 나타났습니다. 뉴욕증시는 S&amp;P 500(+0.71%), 나스닥(+0.63%), 다우(+0.86%)가 일제히 상승하며 산타랠리 기대를 이어갔습니다. 다만 미국발 반도체 수출 규제와 물가 부담, 원/달러 환율 상승(1,342원, +0.44%)은 연휴 이후 확인해야 할 변수입니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 미국 반도체 수출 규제의 파장, 휴장 이후 외국인 수급 방향, 코스피 5,300선 재도전 여부</div>
+    </div>
+  </div>
+</div>
+
+<!-- ② 주요 지수 (실제 데이터) -->
+<div class="section">
+  <h2>② 주요 지수 <span style="font-size:11px;font-weight:400;color:var(--dim)">(국내 장중·마감 기준)</span></h2>
+  <div class="index-grid">
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">S&amp;P 500</div>
+      <div class="index-val">7,431</div>
+      <div class="index-chg up">▲ +0.71%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">산타랠리 기대 속 상승</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">나스닥</div>
+      <div class="index-val">25,187</div>
+      <div class="index-chg up">▲ +0.63%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">규제 부담에도 동반 강세</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">다우존스</div>
+      <div class="index-val">50,539</div>
+      <div class="index-chg up">▲ +0.86%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">3대 지수 중 상대적 강세</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">코스피</div>
+      <div class="index-val">5,246</div>
+      <div class="index-chg up">▲ +0.44%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">기관 매수에 5,200선 방어</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">코스닥</div>
+      <div class="index-val">737.23</div>
+      <div class="index-chg down">▼ -0.45%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">코스피와 달리 약세</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">USD/KRW</div>
+      <div class="index-val">1,342</div>
+      <div class="index-chg up">▲ +0.44%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">원화 약세, 외국인 수급 변수</div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- ③ 오늘 장 주요 변수 (해설) -->
+<div class="section">
+  <h2>③ 오늘 장 주요 변수</h2>
+  <div class="card bar-info">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>🎅 <strong>산타랠리 기대</strong> — 뉴욕 3대 지수가 동반 상승했으나, 국내는 5,300선 문턱에서 밀려 랠리 강도에 대한 의문도 제기됩니다.</li>
+        
+        <li>🇺🇸 <strong>미국 반도체 수출 규제</strong> — 일본 증시 기술주가 직격탄을 맞았다는 보도가 나와, 국내 반도체주에도 부담이 될 가능성이 있습니다.</li>
+        
+        <li>🏦 <strong>기관 순매수</strong> — 마감시황 보도에 따르면 기관의 1.5조 원 매수가 코스피 5,200선 방어를 뒷받침했습니다.</li>
+        
+        <li>🇯🇵 <strong>일본 물가 상승</strong> — 도쿄 물가가 1년 반 만에 최고라는 소식에 일본 통화정책 경계감이 커질 수 있습니다.</li>
+        
+        <li>💱 <strong>원/달러 환율 상승</strong> — 원화 약세가 이어질 경우 외국인 매매에 부담으로 작용할 수 있습니다.</li>
+        
+        <li>₿ <strong>비트코인 반등</strong> — 비트코인이 5만 달러에 다가섰다는 보도와 함께 거래소 관련주에 관심이 모이고 있습니다.</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ④ 섹터·종목 체크 (해설) -->
+<div class="section">
+  <h2>④ 주요 섹터 및 종목 체크</h2>
+  <div class="card">
+    <div class="card-inner">
+      <table>
+        <thead>
+          <tr><th>섹터 / 종목</th><th>주목 이유</th><th>방향성</th></tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>삼성전자·반도체</td>
+            <td>미국 수출 규제의 영향과 국내 기업의 대응 여력 확인 필요</td>
+            <td class="warn-txt">→ 중립, 변동성 주의</td>
+          </tr>
+          
+          <tr>
+            <td>현대차</td>
+            <td>삼성과의 협력 시너지에 대한 관심</td>
+            <td class="warn-txt">→ 중립</td>
+          </tr>
+          
+          <tr>
+            <td>가상자산 관련주</td>
+            <td>비트코인 반등에 우리기술투자·티사이언티픽 등 거래소 관련주 주목</td>
+            <td class="up-txt">▲ 강세 가능성</td>
+          </tr>
+          
+          <tr>
+            <td>로봇</td>
+            <td>미국의 대중국 수출 통제 국면에서 국내 업체의 틈새 기회 거론</td>
+            <td class="warn-txt">→ 중립, 정책 확인</td>
+          </tr>
+          
+          <tr>
+            <td>코스닥 성장주</td>
+            <td>코스피 대비 부진한 흐름으로 투자심리 회복 확인 필요</td>
+            <td class="down-txt">▼ 약세 경계</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ⑤ 핵심 체크리스트 (해설) -->
+<div class="section">
+  <h2>⑤ 오늘 장 핵심 체크리스트</h2>
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>☑️ <strong>반도체 규제 세부 내용</strong> — 적용 범위에 따라 국내 반도체 대형주의 방향이 달라질 수 있습니다.</li>
+        
+        <li>☑️ <strong>외국인·기관 수급</strong> — 기관 매수가 이어지고 외국인이 돌아오는지가 지수 안정의 관건입니다.</li>
+        
+        <li>☑️ <strong>원/달러 환율 흐름</strong> — 추가 상승 시 외국인 자금 이탈 우려가 커질 수 있습니다.</li>
+        
+        <li>☑️ <strong>휴장 이후 해외 증시</strong> — 연휴로 거래가 얇아질 수 있어 뉴욕증시 재개장 흐름을 확인해야 합니다.</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-25 23:38 KST</div>
+
+
+</body>
+</html>
