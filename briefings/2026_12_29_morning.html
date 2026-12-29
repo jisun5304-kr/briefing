@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시황 브리핑 — 12/29 (화) 오전</title>
+<style>
+:root{--bg:#f5f5f3;--surface:#fff;--border:#e0e0dc;--thead:#f0f0ee;--row-hover:#f8f8f6;--text:#222;--dim:#666;--muted:#aaa;--summary-bg:#eff6ff;--summary-border:#93c5fd;--summary-text:#1e3a5f;--card-shadow:0 1px 4px rgba(0,0,0,.06);--up:#16a34a;--up-bg:rgba(22,163,74,.08);--down:#dc2626;--down-bg:rgba(220,38,38,.08);--info:#3b82f6;--info-bg:rgba(59,130,246,.08);--warn:#d97706;--warn-bg:rgba(217,119,6,.08)}
+html.dark{--bg:#0b1120;--surface:#131e33;--border:#1e2e4a;--thead:#0f1928;--row-hover:#1a2940;--text:#dce6f5;--dim:#8fa4c0;--muted:#5a7090;--summary-bg:rgba(59,130,246,.08);--summary-border:#3b82f6;--summary-text:#dce6f5;--card-shadow:0 1px 4px rgba(0,0,0,.3);--up:#4ade80;--up-bg:rgba(74,222,128,.10);--down:#f87171;--down-bg:rgba(248,113,113,.10);--info:#3b82f6;--info-bg:rgba(59,130,246,.10);--warn:#fbbf24;--warn-bg:rgba(251,191,36,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;line-height:1.6;padding:16px}
+h2{font-size:15px;font-weight:700;margin-bottom:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px;box-shadow:var(--card-shadow);position:relative;margin-bottom:12px}
+.card.bar-up::before,.card.bar-down::before,.card.bar-info::before,.card.bar-warn::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.card.bar-up::before{background:var(--up)}.card.bar-down::before{background:var(--down)}.card.bar-info::before{background:var(--info)}.card.bar-warn::before{background:var(--warn)}
+.card-inner{padding-left:8px}
+.index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:600px){.index-grid{grid-template-columns:1fr}}
+.index-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;position:relative}
+.index-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:8px 0 0 8px}
+.index-card.up::before{background:var(--up)}.index-card.down::before{background:var(--down)}.index-card.flat::before{background:var(--warn)}
+.signal{position:absolute;top:10px;right:10px;width:10px;height:10px;border-radius:50%}
+.signal.up{background:var(--up);box-shadow:0 0 8px rgba(74,222,128,.5)}.signal.down{background:var(--down);box-shadow:0 0 8px rgba(248,113,113,.5)}.signal.flat{background:var(--warn);box-shadow:0 0 8px rgba(251,191,36,.5)}
+.index-name{font-size:11px;color:var(--dim);margin-bottom:4px;font-weight:600}
+.index-val{font-size:20px;font-weight:700}
+.index-chg{font-size:13px;font-weight:600;margin-top:2px}
+.index-chg.up{color:var(--up)}.index-chg.down{color:var(--down)}.index-chg.flat{color:var(--warn)}
+.section{margin-bottom:20px}
+.bullet-list{list-style:none;padding:0}
+.bullet-list li{padding:5px 0;border-bottom:1px solid var(--border);font-size:13px}
+.bullet-list li:last-child{border-bottom:none}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--thead);color:var(--dim);font-size:11px;font-weight:600;padding:7px 10px;text-align:left}
+td{padding:7px 10px;border-bottom:1px solid var(--border)}
+tr:hover td{background:var(--row-hover)}
+.up-txt{color:var(--up);font-weight:600}.down-txt{color:var(--down);font-weight:600}.warn-txt{color:var(--warn);font-weight:600}
+.disclaimer{margin-top:24px;padding:10px 14px;border-radius:6px;background:var(--thead);color:var(--muted);font-size:11.5px;text-align:center}
+</style>
+<script>
+const params=new URLSearchParams(location.search);
+if(params.get('theme')==='dark') document.documentElement.classList.add('dark');
+window.addEventListener('message',e=>{if(e.data&&e.data.type==='theme'){document.documentElement.classList.toggle('dark',e.data.theme==='dark');}});
+</script>
+</head>
+<body>
+
+<!-- ① 한 줄 요약 -->
+<div class="section">
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <div style="font-size:12px;color:var(--dim);margin-bottom:4px">🌅 오전 브리핑 · 12/29 (화) 07:30</div>
+      <div style="font-size:16px;font-weight:700;margin-bottom:6px">🌅 미국 3대 지수 동반 약세, 국내는 배당락에도 반등 흐름</div>
+      <div style="font-size:13px;color:var(--dim)">밤사이 미국 증시는 S&amp;P 500 -0.16%, 나스닥 -0.38%, 다우존스 -0.11%로 3대 지수가 소폭 하락했습니다. 미국의 쿠바 공습 보도로 지정학 불확실성이 부각됐고, 트럼프 대통령의 연준 비판 발언도 부담 요인으로 거론됩니다. 반면 국내는 코스피가 5,221(+1.59%), 코스닥이 753.31(+2.12%)로 배당락 부담을 딛고 강세를 보이고 있습니다. 원·달러 환율은 1,332원(-0.07%) 수준이나, 공습 소식에 따른 변동성 확대 가능성은 경계할 필요가 있습니다.</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--up);font-weight:600">✅ 오늘 관전 포인트: 쿠바 공습 관련 후속 전개와 환율 변동성, 배당락 이후 코스피 5,200선 안착 여부, 반도체 대형주와 방산주 수급</div>
+    </div>
+  </div>
+</div>
+
+<!-- ② 주요 지수 (실제 데이터) -->
+<div class="section">
+  <h2>② 주요 지수 <span style="font-size:11px;font-weight:400;color:var(--dim)">(밤사이 미국 증시 마감 기준)</span></h2>
+  <div class="index-grid">
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">S&amp;P 500</div>
+      <div class="index-val">7,419</div>
+      <div class="index-chg down">▼ -0.16%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">지정학 불확실성 속 소폭 하락</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">나스닥</div>
+      <div class="index-val">25,091</div>
+      <div class="index-chg down">▼ -0.38%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">3대 지수 중 낙폭 상대적 우위, 기술주 관망</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">다우존스</div>
+      <div class="index-val">50,482</div>
+      <div class="index-chg down">▼ -0.11%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">약보합, 상대적으로 제한된 조정</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">코스피</div>
+      <div class="index-val">5,221</div>
+      <div class="index-chg up">▲ +1.59%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">배당락에도 5,200선 회복 흐름</div>
+    </div>
+    
+    <div class="index-card up">
+      <div class="signal up"></div>
+      <div class="index-name">코스닥</div>
+      <div class="index-val">753.31</div>
+      <div class="index-chg up">▲ +2.12%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">코스피보다 강한 탄력</div>
+    </div>
+    
+    <div class="index-card down">
+      <div class="signal down"></div>
+      <div class="index-name">USD/KRW</div>
+      <div class="index-val">1,332</div>
+      <div class="index-chg down">▼ -0.07%</div>
+      <div style="font-size:11px;color:var(--dim);margin-top:2px">소폭 하락, 지정학 변수에 변동성 주의</div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- ③ 오늘 장 주요 변수 (해설) -->
+<div class="section">
+  <h2>③ 오늘 장 주요 변수</h2>
+  <div class="card bar-info">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>⚠️ <strong>美 쿠바 공습 보도</strong> — 금융시장과 환율이 출렁인 것으로 전해져, 확전 여부에 따라 위험선호가 흔들릴 가능성</li>
+        
+        <li>🏦 <strong>트럼프의 연준 비판</strong> — 연준을 ‘가장 위험한 적’으로 지칭한 발언이 보도되며 통화정책 독립성 논란 재부각 가능성</li>
+        
+        <li>📅 <strong>국내 배당락</strong> — 배당락 부담에도 개인 매수세가 유입되며 코스피가 5,200선을 회복했다는 보도</li>
+        
+        <li>💾 <strong>반도체 대형주 거래 집중</strong> — 삼성전자·SK하이닉스에 대규모 거래가 몰려 지수 영향력이 큰 상황</li>
+        
+        <li>🥇 <strong>안전자산 흐름 차별화</strong> — 금이 주가와 함께 하락하는 반면 미국 지방채는 인기를 끈다는 분석</li>
+        
+        <li>🔭 <strong>내년 증시 전망 점검</strong> — 연말을 맞아 올해 드러난 구조적 한계와 내년 핵심 변수에 대한 논의 확대</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ④ 섹터·종목 체크 (해설) -->
+<div class="section">
+  <h2>④ 주요 섹터 및 종목 체크</h2>
+  <div class="card">
+    <div class="card-inner">
+      <table>
+        <thead>
+          <tr><th>섹터 / 종목</th><th>주목 이유</th><th>방향성</th></tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>삼성전자</td>
+            <td>거래가 집중되는 대표 대형주로, 지수 반등의 지속성을 가늠할 잣대</td>
+            <td class="up-txt">▲ 강세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>SK하이닉스</td>
+            <td>거래 관심은 높으나 나스닥 약세에 따른 변동성 가능성</td>
+            <td class="warn-txt">→ 중립 전망</td>
+          </tr>
+          
+          <tr>
+            <td>방산(한화시스템·LIG 등)</td>
+            <td>쿠바 공습 보도에 따른 지정학 이슈로 관심 부각</td>
+            <td class="up-txt">▲ 강세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>고배당주</td>
+            <td>배당락 이후 차익 매물 출회 가능성</td>
+            <td class="down-txt">▼ 약세 전망</td>
+          </tr>
+          
+          <tr>
+            <td>가상자산 관련주</td>
+            <td>비트코인 반등에도 마운트곡스 물량 이동이 수급 변수</td>
+            <td class="warn-txt">→ 중립 전망</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ⑤ 핵심 체크리스트 (해설) -->
+<div class="section">
+  <h2>⑤ 오늘 장 핵심 체크리스트</h2>
+  <div class="card bar-warn">
+    <div class="card-inner">
+      <ul class="bullet-list">
+        
+        <li>☑️ <strong>쿠바 사태 후속 전개</strong> — 확전이나 주요국 대응에 따라 증시와 환율의 방향이 달라질 수 있음</li>
+        
+        <li>☑️ <strong>원·달러 환율 변동성</strong> — 급등 시 외국인 수급에 부담이 될 수 있음</li>
+        
+        <li>☑️ <strong>배당락 이후 수급</strong> — 개인 매수에 더해 외국인·기관이 동참하는지가 반등 지속의 관건</li>
+        
+        <li>☑️ <strong>연말 휴장 일정</strong> — 폐장을 앞두고 거래 감소와 변동성 확대에 유의</li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<div class="disclaimer">본 브리핑은 공개된 시장 데이터(지수·환율은 실시간 수집)를 기반으로 자동 생성된 참고용 정보입니다. 해설·전망은 AI가 작성했으며, 투자 판단의 최종 책임은 투자자 본인에게 있고 본 내용은 투자 권유가 아닙니다. · 생성 2026-12-29 13:19 KST</div>
+
+
+</body>
+</html>
