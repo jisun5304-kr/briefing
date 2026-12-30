@@ -4380,5 +4380,18 @@
         "file": "briefings/2026_12_30_night.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "label": "2026년 12월 31일 (목)",
+    "sessions": [
+      {
+        "time": "23:00",
+        "emoji": "🌙",
+        "period": "밤",
+        "ready": true,
+        "file": "briefings/2026_12_31_night.html"
+      }
+    ]
   }
 ]
