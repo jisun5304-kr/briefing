@@ -4400,5 +4400,18 @@
         "file": "briefings/2026_12_31_night.html"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "label": "2027년 1월 1일 (금)",
+    "sessions": [
+      {
+        "time": "16:00",
+        "emoji": "☀️",
+        "period": "오후",
+        "ready": true,
+        "file": "briefings/2027_01_01_afternoon.html"
+      }
+    ]
   }
 ]
