@@ -4386,6 +4386,13 @@
     "label": "2026년 12월 31일 (목)",
     "sessions": [
       {
+        "time": "07:30",
+        "emoji": "🌅",
+        "period": "오전",
+        "ready": true,
+        "file": "briefings/2026_12_31_morning.html"
+      },
+      {
         "time": "23:00",
         "emoji": "🌙",
         "period": "밤",
