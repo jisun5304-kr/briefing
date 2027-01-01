@@ -4427,5 +4427,18 @@
         "file": "briefings/2027_01_01_night.html"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "label": "2027년 1월 2일 (토)",
+    "sessions": [
+      {
+        "time": "16:00",
+        "emoji": "☀️",
+        "period": "오후",
+        "ready": true,
+        "file": "briefings/2027_01_02_afternoon.html"
+      }
+    ]
   }
 ]
